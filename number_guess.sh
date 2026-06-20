@@ -49,3 +49,5 @@ do
 done
 
 # feat: implement guessing loop
+
+# refactor: optimize queries
